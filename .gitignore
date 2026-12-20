@@ -1,0 +1,7 @@
+个人AI工作台.jpg
+.env
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
